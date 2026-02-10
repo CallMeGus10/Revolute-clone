@@ -97,6 +97,7 @@ html {
     flex-direction: column;
     gap: 3px;
     padding-top: 6px;
+    cursor: pointer;
 }
 
 .hero-title{
